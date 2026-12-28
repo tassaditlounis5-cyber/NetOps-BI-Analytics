@@ -1,0 +1,1100 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/21/2026 6:04:44 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-V06VBMU"
+  DTS:CreatorName="DESKTOP-V06VBMU\CBS"
+  DTS:DelayValidation="True"
+  DTS:DTSID="{41745A4E-77B3-415B-B1B0-AFB091597F3C}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1036"
+  DTS:ObjectName="02_REGISTRE_CSV"
+  DTS:PackageType="5"
+  DTS:VersionBuild="20"
+  DTS:VersionGUID="{1ACE5F05-9F7B-46BA-8209-8BC60395F716}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{53C0AABA-3581-4D58-9CF1-2F0458A19FEC}"
+      DTS:ObjectName="Gestionnaire de connexions de fichiers plats 1">
+      <DTS:PropertyExpression
+        DTS:Name="ConnectionString">@[User::CheminCSV]</DTS:PropertyExpression>
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1036"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\BI_Supervision_Incidents_Reseau-main\BI_Supervision_Incidents_Reseau_Sources\registre_interventions_externe.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Ref_Intervention"
+              DTS:DTSID="{272140C9-4D96-49E6-B3D6-4303866D5541}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Code_Equipement"
+              DTS:DTSID="{8F4211B6-B630-4689-B108-AD39F6472C26}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Ref_Incident"
+              DTS:DTSID="{ECF684FC-B0DE-40DD-8607-38E2523737C9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Date_Intervention"
+              DTS:DTSID="{5B5F1658-8923-4520-968B-C99D8BEC05CC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Technicien"
+              DTS:DTSID="{FA929235-24D3-48D0-8F8E-B1C8E73AACDF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Type_Intervention"
+              DTS:DTSID="{E2649657-2C81-4398-B641-440C757BE66A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Description"
+              DTS:DTSID="{99F91964-7775-4503-8BEC-EE178AC41C4D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Duree_Minutes"
+              DTS:DTSID="{138ACF24-BE35-4420-BAD1-0F72E22E778E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x003B_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Cout_DA"
+              DTS:DTSID="{53826370-B243-4598-B09C-255F6C0C7D8A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Statut"
+              DTS:DTSID="{3F3826F4-5B84-4311-B96B-804666A990F6}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables>
+    <DTS:Variable
+      DTS:CreationName=""
+      DTS:Description="Chemin du CSV original : ajuster en chemin absolu si nécessaire."
+      DTS:DTSID="{2F8AC049-02D9-4E7B-A359-6A0B02CA3349}"
+      DTS:IncludeInDebugDump="2345"
+      DTS:Namespace="User"
+      DTS:ObjectName="CheminCSV">
+      <DTS:VariableValue
+        DTS:DataType="8">C:\BI_Supervision_Incidents_Reseau-main\BI_Supervision_Incidents_Reseau_Sources\registre_interventions_externe.csv</DTS:VariableValue>
+    </DTS:Variable>
+  </DTS:Variables>
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Fichier CSV vers Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:DelayValidation="True"
+      DTS:Description="Tâche de flux de données"
+      DTS:DTSID="{0BE13399-B479-4E22-8992-BE5ACE76A021}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Fichier CSV vers Staging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Fichier CSV vers Staging\Colonne dérivée"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Colonne dérivée;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;0"
+              description="Crée de nouvelles valeurs de colonne en appliquant des expressions aux colonnes d'entrée de transformation. Créez de nouvelles colonnes ou remplacez celles qui existent déjà. Par exemple, concaténez les valeurs de la colonne 'prénom' et de la colonne 'nom' pour créer une colonne 'nom complet'."
+              name="Colonne dérivée"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\Fichier CSV vers Staging\Colonne dérivée.Inputs[Entrée de colonne dérivée]"
+                  description="Entrée de la transformation de colonnes dérivées"
+                  name="Entrée de colonne dérivée">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie de colonne dérivée]"
+                  description="Sortie par défaut de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  name="Sortie de colonne dérivée"
+                  synchronousInputId="Package\Fichier CSV vers Staging\Colonne dérivée.Inputs[Entrée de colonne dérivée]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[NomFichier]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Calcul"
+                      errorRowDisposition="FailComponent"
+                      length="34"
+                      lineageId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[NomFichier]"
+                      name="NomFichier"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression de colonne dérivée"
+                          name="Expression">"registre_interventions_externe.csv"</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Expression claire de colonne dérivée"
+                          expressionType="Notify"
+                          name="FriendlyExpression">"registre_interventions_externe.csv"</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée]"
+                  description="Sortie d'erreur de la transformation de colonnes dérivées"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de colonne dérivée"
+                  synchronousInputId="Package\Fichier CSV vers Staging\Colonne dérivée.Inputs[Entrée de colonne dérivée]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie d'erreur de colonne dérivée].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Fichier CSV vers Staging\Destination OLE DB"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="Destination OLE DB;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;4"
+              description="Destination OLE DB"
+              name="Destination OLE DB"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Nombre de secondes avant l'expiration d'une commande.  Une valeur égale à 0 indique un délai d'expiration infini."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowset">[dbo].[stg_Intervention]</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie la variable contenant le nom de l'objet de base de données utilisé pour ouvrir un ensemble de lignes."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="Commande SQL à exécuter."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie la page de codes de la colonne à utiliser lorsque les informations de page de codes ne sont pas disponibles à partir de la source de données."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Force l'utilisation de la valeur de propriété DefaultCodePage lors de la description des données caractères."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie le mode utilisé pour accéder à la base de données."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les valeurs fournies pour les colonnes d'identité seront copiées à la destination. Si la valeur est définie à False, les valeurs des colonnes d'identité seront générées automatiquement à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indique si les colonnes contenant la valeur NULL auront cette valeur NULL copiée à la destination. Si la valeur est définie à False, les colonnes contenant la valeur NULL auront leurs valeurs par défaut insérées à la destination. Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadKeepNulls">true</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie les options à utiliser avec le chargement rapide.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Spécifie quand les validations sont émises pendant l'insertion des données.  Une valeur égale à 0 spécifie qu'une validation sera émise à la fin de l'insertion des données.  Ne s'applique que si le chargement rapide est activé."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Fichier CSV vers Staging\Destination OLE DB.Connections[OleDbConnection]"
+                  connectionManagerID="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}:external"
+                  connectionManagerRefId="Project.ConnectionManagers[CM_ODS]"
+                  description="Connexion OLE DB en cours d'exécution utilisée pour accéder à la base de données."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+                  errorOrTruncationOperation="Insérer"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="Entrée de destination OLE DB">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Ref_Intervention]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Ref_Intervention"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Ref_Intervention]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Ref_Intervention]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Code_Equipement]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Code_Equipement"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Code_Equipement]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Code_Equipement]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Ref_Incident]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Ref_Incident"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Ref_Incident]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Ref_Incident]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Date_Intervention]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Date_Intervention"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Date_Intervention]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Date_Intervention]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Technicien]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Technicien"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Technicien]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Technicien]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Type_Intervention]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Type_Intervention"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Type_Intervention]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Type_Intervention]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Description]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Description"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Description]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Description]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Duree_Minutes]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Duree_Minutes"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Duree_Minutes]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Duree_Minutes]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Cout_DA]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Cout_DA"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Cout_DA]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Cout_DA]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[Statut]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="Statut"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Statut]"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Statut]" />
+                    <inputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].Columns[NomFichier]"
+                      cachedDataType="wstr"
+                      cachedLength="34"
+                      cachedName="NomFichier"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[NomFichier]"
+                      lineageId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie de colonne dérivée].Columns[NomFichier]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Ref_Intervention]"
+                      dataType="wstr"
+                      length="100"
+                      name="Ref_Intervention" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Code_Equipement]"
+                      dataType="wstr"
+                      length="100"
+                      name="Code_Equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Ref_Incident]"
+                      dataType="wstr"
+                      length="100"
+                      name="Ref_Incident" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Date_Intervention]"
+                      dataType="wstr"
+                      length="100"
+                      name="Date_Intervention" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Technicien]"
+                      dataType="wstr"
+                      length="100"
+                      name="Technicien" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Type_Intervention]"
+                      dataType="wstr"
+                      length="100"
+                      name="Type_Intervention" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Description]"
+                      dataType="wstr"
+                      length="200"
+                      name="Description" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Duree_Minutes]"
+                      dataType="wstr"
+                      length="100"
+                      name="Duree_Minutes" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Cout_DA]"
+                      dataType="wstr"
+                      length="100"
+                      name="Cout_DA" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[Statut]"
+                      dataType="wstr"
+                      length="100"
+                      name="Statut" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB].ExternalColumns[NomFichier]"
+                      dataType="wstr"
+                      length="200"
+                      name="NomFichier" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Fichier CSV vers Staging\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de destination OLE DB"
+                  synchronousInputId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Fichier CSV vers Staging\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Fichier CSV vers Staging\Destination OLE DB.Outputs[Sortie d'erreur de destination OLE DB].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Fichier CSV vers Staging\Source du fichier plat"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Source du fichier plat;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; Tous droits réservés; http://www.microsoft.com/sql/support;1"
+              description="Source du fichier plat"
+              localeId="1036"
+              name="Source du fichier plat"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Spécifie si les colonnes dont la longueur est zéro sont traitées comme des valeurs NULL."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Spécifie le nom d'une colonne de sortie contenant le nom du fichier. Si aucun nom n'est spécifié, aucune colonne de sortie contenant le nom du fichier ne sera générée."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Fichier CSV vers Staging\Source du fichier plat.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats 1]"
+                  connectionManagerRefId="Package.ConnectionManagers[Gestionnaire de connexions de fichiers plats 1]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat]"
+                  name="Sortie de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Ref_Intervention]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Ref_Intervention]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Ref_Intervention]"
+                      name="Ref_Intervention"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Code_Equipement]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Code_Equipement]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Code_Equipement]"
+                      name="Code_Equipement"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Ref_Incident]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Ref_Incident]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Ref_Incident]"
+                      name="Ref_Incident"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Date_Intervention]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Date_Intervention]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Date_Intervention]"
+                      name="Date_Intervention"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Technicien]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Technicien]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Technicien]"
+                      name="Technicien"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Type_Intervention]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Type_Intervention]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Type_Intervention]"
+                      name="Type_Intervention"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Description]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Description]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Description]"
+                      name="Description"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Duree_Minutes]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Duree_Minutes]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Duree_Minutes]"
+                      name="Duree_Minutes"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Cout_DA]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Cout_DA]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Cout_DA]"
+                      name="Cout_DA"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Statut]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Statut]"
+                      length="50"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].Columns[Statut]"
+                      name="Statut"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si la colonne utilise les routines d'analyse les plus rapides, avec des paramètres régionaux neutres."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indique si les données sont au format binaire."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Ref_Intervention]"
+                      dataType="wstr"
+                      length="50"
+                      name="Ref_Intervention" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Code_Equipement]"
+                      dataType="wstr"
+                      length="50"
+                      name="Code_Equipement" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Ref_Incident]"
+                      dataType="wstr"
+                      length="50"
+                      name="Ref_Incident" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Date_Intervention]"
+                      dataType="wstr"
+                      length="50"
+                      name="Date_Intervention" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Technicien]"
+                      dataType="wstr"
+                      length="50"
+                      name="Technicien" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Type_Intervention]"
+                      dataType="wstr"
+                      length="50"
+                      name="Type_Intervention" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Description]"
+                      dataType="wstr"
+                      length="50"
+                      name="Description" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Duree_Minutes]"
+                      dataType="wstr"
+                      length="50"
+                      name="Duree_Minutes" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Cout_DA]"
+                      dataType="wstr"
+                      length="50"
+                      name="Cout_DA" />
+                    <externalMetadataColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat].ExternalColumns[Statut]"
+                      dataType="wstr"
+                      length="50"
+                      name="Statut" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat]"
+                  isErrorOut="true"
+                  name="Sortie d'erreur de source de fichier plat">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Colonne de sortie d'erreur de source de fichier plat"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat].Columns[Colonne de sortie d'erreur de source de fichier plat]"
+                      name="Colonne de sortie d'erreur de source de fichier plat" />
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie d'erreur de source de fichier plat].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Fichier CSV vers Staging.Paths[Sortie de colonne dérivée]"
+              endId="Package\Fichier CSV vers Staging\Destination OLE DB.Inputs[Entrée de destination OLE DB]"
+              name="Sortie de colonne dérivée"
+              startId="Package\Fichier CSV vers Staging\Colonne dérivée.Outputs[Sortie de colonne dérivée]" />
+            <path
+              refId="Package\Fichier CSV vers Staging.Paths[Sortie de source de fichier plat]"
+              endId="Package\Fichier CSV vers Staging\Colonne dérivée.Inputs[Entrée de colonne dérivée]"
+              name="Sortie de source de fichier plat"
+              startId="Package\Fichier CSV vers Staging\Source du fichier plat.Outputs[Sortie de source de fichier plat]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Journal"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{670C02F8-E7FC-4E8E-94C7-5938190AC071}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Journal"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}"
+          SQLTask:SqlStatementSource="INSERT dbo.etl_Journal (Etape, Statut, Lues, Chargees, Doublons, Corrigees, Rejetees, Quarantaine)&#xA;SELECT N'02 CSV', N'Succès',&#xA;  (SELECT COUNT(*) FROM dbo.stg_Intervention),&#xA;  (SELECT COUNT(*) FROM dbo.ods_Intervention),&#xA;  (SELECT COUNT(*) FROM dbo.ods_Rejet WHERE Categorie=N'Doublon'),&#xA;  (SELECT COUNT(DISTINCT Ref_Intervention) FROM dbo.ods_Anomalie WHERE Action=N'Corrigée'),&#xA;  (SELECT COUNT(*) FROM dbo.ods_Rejet WHERE Categorie=N'Rejet'),&#xA;  (SELECT COUNT(*) FROM dbo.ods_Rejet WHERE Categorie=N'Quarantaine');" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Nettoyage"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{C4B9BB5A-7E98-44A5-9535-749FB4234E43}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Nettoyage"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}"
+          SQLTask:SqlStatementSource="SET NOCOUNT ON;&#xA;SET XACT_ABORT ON;&#xA;&#xA;BEGIN TRY&#xA;    BEGIN TRANSACTION;&#xA;&#xA;    -- 1. Normalisation des champs du staging&#xA;&#xA;    SELECT&#xA;        s.*,&#xA;        NULLIF(UPPER(LTRIM(RTRIM(COALESCE(s.Ref_Intervention,N'')))),N'') AS ref_norm,&#xA;        NULLIF(UPPER(LTRIM(RTRIM(COALESCE(s.Code_Equipement,N'')))),N'') AS eq_norm,&#xA;        NULLIF(UPPER(LTRIM(RTRIM(COALESCE(s.Ref_Incident,N'')))),N'') AS inc_norm,&#xA;        LTRIM(RTRIM(COALESCE(s.Date_Intervention,N''))) AS date_txt,&#xA;        LTRIM(RTRIM(COALESCE(s.Duree_Minutes,N''))) AS duree_txt,&#xA;&#xA;        REPLACE(REPLACE(&#xA;            LTRIM(RTRIM(COALESCE(s.Cout_DA,N''))),&#xA;            N' ',N''),N',',N'.') AS cout_txt,&#xA;&#xA;        COALESCE(&#xA;            NULLIF(LTRIM(RTRIM(s.Technicien)),N''),&#xA;            N'Non renseigné'&#xA;        ) AS tech_norm,&#xA;&#xA;        UPPER(LEFT(LTRIM(RTRIM(COALESCE(s.Type_Intervention,N''))),1))&#xA;        + LOWER(SUBSTRING(LTRIM(RTRIM(COALESCE(s.Type_Intervention,N''))),2,100))&#xA;        AS type_norm,&#xA;&#xA;        UPPER(LEFT(LTRIM(RTRIM(COALESCE(s.Statut,N''))),1))&#xA;        + LOWER(SUBSTRING(LTRIM(RTRIM(COALESCE(s.Statut,N''))),2,100))&#xA;        AS statut_norm,&#xA;&#xA;        CONCAT(&#xA;            s.Ref_Intervention,N';',&#xA;            s.Code_Equipement,N';',&#xA;            s.Ref_Incident,N';',&#xA;            s.Date_Intervention,N';',&#xA;            s.Technicien,N';',&#xA;            s.Type_Intervention,N';',&#xA;            s.Description,N';',&#xA;            s.Duree_Minutes,N';',&#xA;            s.Cout_DA,N';',&#xA;            s.Statut&#xA;        ) AS ligne_brute&#xA;&#xA;    INTO #normalise&#xA;    FROM dbo.stg_Intervention s;&#xA;&#xA;    -- 2. Détection des doublons&#xA;&#xA;    SELECT&#xA;        n.*,&#xA;        CONVERT(VARBINARY(2000),n.ligne_brute) AS ligne_binaire&#xA;    INTO #brut&#xA;    FROM #normalise n;&#xA;&#xA;    SELECT&#xA;        b.*,&#xA;        ROW_NUMBER() OVER (&#xA;            PARTITION BY b.ref_norm,b.ligne_binaire&#xA;            ORDER BY (SELECT NULL)&#xA;        ) AS rang&#xA;    INTO #dedup&#xA;    FROM #brut b;&#xA;&#xA;    SELECT&#xA;        b.ref_norm,&#xA;        COUNT(DISTINCT b.ligne_binaire) AS variantes&#xA;    INTO #conflits&#xA;    FROM #brut b&#xA;    WHERE b.ref_norm IS NOT NULL&#xA;    GROUP BY b.ref_norm;&#xA;&#xA;    -- 3. Harmonisation et conversion des types&#xA;&#xA;    SELECT&#xA;        d.*,&#xA;&#xA;        CASE&#xA;            WHEN LEN(d.date_txt)=10&#xA;                 AND SUBSTRING(d.date_txt,5,1)=N'-'&#xA;                 AND SUBSTRING(d.date_txt,8,1)=N'-'&#xA;                THEN TRY_CONVERT(DATE,d.date_txt,23)&#xA;&#xA;            WHEN LEN(d.date_txt)=10&#xA;                 AND SUBSTRING(d.date_txt,5,1)=N'/'&#xA;                 AND SUBSTRING(d.date_txt,8,1)=N'/'&#xA;                THEN TRY_CONVERT(DATE,d.date_txt,111)&#xA;&#xA;            WHEN LEN(d.date_txt)=10&#xA;                 AND SUBSTRING(d.date_txt,3,1)=N'/'&#xA;                 AND SUBSTRING(d.date_txt,6,1)=N'/'&#xA;                THEN TRY_CONVERT(DATE,d.date_txt,103)&#xA;&#xA;            WHEN LEN(d.date_txt)=10&#xA;                 AND SUBSTRING(d.date_txt,3,1)=N'-'&#xA;                 AND SUBSTRING(d.date_txt,6,1)=N'-'&#xA;                THEN TRY_CONVERT(DATE,d.date_txt,105)&#xA;&#xA;            ELSE NULL&#xA;        END AS date_i,&#xA;&#xA;        CASE&#xA;            WHEN d.duree_txt=N'' THEN NULL&#xA;&#xA;            WHEN h.pos&gt;0 THEN&#xA;                CASE&#xA;                    WHEN hpart.heures&gt;=0&#xA;                         AND hpart.minutes BETWEEN 0 AND 59&#xA;                    THEN TRY_CONVERT(&#xA;                        INT,&#xA;                        CONVERT(BIGINT,hpart.heures)*60+hpart.minutes&#xA;                    )&#xA;                    ELSE NULL&#xA;                END&#xA;&#xA;            ELSE TRY_CONVERT(INT,d.duree_txt)&#xA;        END AS duree_n,&#xA;&#xA;        TRY_CONVERT(&#xA;            DECIMAL(12,2),&#xA;            NULLIF(d.cout_txt,N'')&#xA;        ) AS cout_n&#xA;&#xA;    INTO #type&#xA;    FROM #dedup d&#xA;&#xA;    CROSS APPLY (&#xA;        SELECT CHARINDEX(N'h',LOWER(d.duree_txt)) AS pos&#xA;    ) h&#xA;&#xA;    CROSS APPLY (&#xA;        SELECT&#xA;            TRY_CONVERT(&#xA;                INT,&#xA;                NULLIF(&#xA;                    LEFT(&#xA;                        d.duree_txt,&#xA;                        CASE WHEN h.pos&gt;0 THEN h.pos-1 ELSE 0 END&#xA;                    ),&#xA;                    N''&#xA;                )&#xA;            ) AS heures,&#xA;&#xA;            TRY_CONVERT(&#xA;                INT,&#xA;                NULLIF(SUBSTRING(d.duree_txt,h.pos+1,100),N'')&#xA;            ) AS minutes&#xA;    ) hpart;&#xA;&#xA;    -- 4. Contrôle des références et de la cohérence&#xA;&#xA;    SELECT&#xA;        t.*,&#xA;&#xA;        CASE&#xA;            WHEN t.rang&gt;1&#xA;                THEN N'Doublon strict'&#xA;&#xA;            WHEN t.ref_norm IS NULL&#xA;                THEN N'Référence intervention manquante'&#xA;&#xA;            WHEN LEN(t.ref_norm)&gt;20&#xA;                THEN N'Référence intervention invalide'&#xA;&#xA;            WHEN c.variantes&gt;1&#xA;                THEN N'Doublon contradictoire'&#xA;&#xA;            WHEN e.id_equipement IS NULL&#xA;                THEN N'Équipement inconnu'&#xA;&#xA;            WHEN i.id_incident IS NULL&#xA;                THEN N'Incident inconnu'&#xA;&#xA;            WHEN i.id_equipement&lt;&gt;e.id_equipement&#xA;                THEN N'Couple incident/équipement incohérent'&#xA;&#xA;            WHEN t.date_txt=N''&#xA;                THEN N'Date manquante'&#xA;&#xA;            WHEN t.date_i IS NULL&#xA;                THEN N'Date invalide'&#xA;&#xA;            WHEN t.date_i&lt;'20260101'&#xA;                 OR t.date_i&gt;='20260701'&#xA;                THEN N'Date hors période'&#xA;&#xA;            WHEN t.date_i&lt;CONVERT(DATE,i.date_detection)&#xA;                THEN N'Date antérieure à la détection'&#xA;&#xA;            WHEN i.etat=N'Résolu'&#xA;                 AND t.date_i&gt;CONVERT(DATE,i.date_cloture)&#xA;                THEN N'Date postérieure à la clôture'&#xA;&#xA;            WHEN t.duree_txt&lt;&gt;N''&#xA;                 AND t.duree_n IS NULL&#xA;                THEN N'Durée invalide'&#xA;&#xA;            WHEN t.cout_txt&lt;&gt;N''&#xA;                 AND t.cout_n IS NULL&#xA;                THEN N'Coût invalide'&#xA;&#xA;            WHEN t.duree_n&lt;0 OR t.cout_n&lt;0&#xA;                THEN N'Durée ou coût négatif'&#xA;&#xA;            WHEN t.type_norm=N'' OR t.statut_norm=N''&#xA;                THEN N'Type ou statut manquant'&#xA;&#xA;            ELSE N''&#xA;        END AS motif&#xA;&#xA;    INTO #controle&#xA;    FROM #type t&#xA;&#xA;    LEFT JOIN #conflits c&#xA;        ON c.ref_norm=t.ref_norm&#xA;&#xA;    LEFT JOIN dbo.ods_Equipement e&#xA;        ON e.code_equipement=t.eq_norm&#xA;&#xA;    LEFT JOIN dbo.ods_Incident i&#xA;        ON i.code_incident=t.inc_norm;&#xA;&#xA;    -- 5. Enregistrement des doublons, rejets et quarantaines&#xA;&#xA;    INSERT INTO dbo.ods_Rejet (&#xA;        NomFichier,&#xA;        Ref_Intervention,&#xA;        Categorie,&#xA;        MotifRejet,&#xA;        LigneBrute&#xA;    )&#xA;    SELECT&#xA;        c.NomFichier,&#xA;        c.ref_norm,&#xA;&#xA;        CASE&#xA;            WHEN c.motif=N'Doublon strict'&#xA;                THEN N'Doublon'&#xA;&#xA;            WHEN c.motif IN (&#xA;                N'Équipement inconnu',&#xA;                N'Incident inconnu'&#xA;            )&#xA;                THEN N'Rejet'&#xA;&#xA;            ELSE N'Quarantaine'&#xA;        END,&#xA;&#xA;        c.motif,&#xA;        c.ligne_brute&#xA;&#xA;    FROM #controle c&#xA;    WHERE c.motif&lt;&gt;N'';&#xA;&#xA;    -- 6. Chargement des interventions valides&#xA;&#xA;    INSERT INTO dbo.ods_Intervention (&#xA;        Ref_Intervention,&#xA;        code_equipement,&#xA;        code_incident,&#xA;        date_intervention,&#xA;        technicien,&#xA;        type_intervention,&#xA;        statut,&#xA;        duree_minutes,&#xA;        cout_da,&#xA;        NomFichier&#xA;    )&#xA;    SELECT&#xA;        c.ref_norm,&#xA;        c.eq_norm,&#xA;        c.inc_norm,&#xA;        c.date_i,&#xA;        c.tech_norm,&#xA;        c.type_norm,&#xA;        c.statut_norm,&#xA;        c.duree_n,&#xA;        c.cout_n,&#xA;        c.NomFichier&#xA;    FROM #controle c&#xA;    WHERE c.motif=N'';&#xA;&#xA;    -- 7. Journalisation des anomalies corrigées&#xA;&#xA;    INSERT INTO dbo.ods_Anomalie (&#xA;        Ref_Intervention,&#xA;        Colonne,&#xA;        ValeurOrigine,&#xA;        Action,&#xA;        Motif&#xA;    )&#xA;    SELECT&#xA;        c.ref_norm,&#xA;        a.colonne,&#xA;        a.origine,&#xA;        N'Corrigée',&#xA;        CONCAT(N'Valeur corrigée : ',a.corrigee)&#xA;&#xA;    FROM #controle c&#xA;&#xA;    CROSS APPLY (VALUES&#xA;&#xA;        (&#xA;            N'Ref_Intervention',&#xA;            CONVERT(NVARCHAR(200),c.Ref_Intervention),&#xA;            CONVERT(NVARCHAR(200),c.ref_norm)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Code_Equipement',&#xA;            CONVERT(NVARCHAR(200),c.Code_Equipement),&#xA;            CONVERT(NVARCHAR(200),c.eq_norm)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Ref_Incident',&#xA;            CONVERT(NVARCHAR(200),c.Ref_Incident),&#xA;            CONVERT(NVARCHAR(200),c.inc_norm)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Date_Intervention',&#xA;            CONVERT(NVARCHAR(200),c.Date_Intervention),&#xA;            CONVERT(NVARCHAR(200),CONVERT(NVARCHAR(10),c.date_i,23))&#xA;        ),&#xA;&#xA;        (&#xA;            N'Technicien',&#xA;            CONVERT(NVARCHAR(200),c.Technicien),&#xA;            CONVERT(NVARCHAR(200),c.tech_norm)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Type_Intervention',&#xA;            CONVERT(NVARCHAR(200),c.Type_Intervention),&#xA;            CONVERT(NVARCHAR(200),c.type_norm)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Statut',&#xA;            CONVERT(NVARCHAR(200),c.Statut),&#xA;            CONVERT(NVARCHAR(200),c.statut_norm)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Duree_Minutes',&#xA;            CONVERT(NVARCHAR(200),c.Duree_Minutes),&#xA;            CONVERT(NVARCHAR(200),c.duree_n)&#xA;        ),&#xA;&#xA;        (&#xA;            N'Cout_DA',&#xA;            CONVERT(NVARCHAR(200),c.Cout_DA),&#xA;            CONVERT(NVARCHAR(200),NULLIF(c.cout_txt,N''))&#xA;        )&#xA;&#xA;    ) a(colonne,origine,corrigee)&#xA;&#xA;    WHERE c.motif=N''&#xA;      AND a.corrigee IS NOT NULL&#xA;      AND CONVERT(VARBINARY(400),COALESCE(a.origine,N''))&#xA;          &lt;&gt;CONVERT(VARBINARY(400),a.corrigee);&#xA;&#xA;    -- 8. Signalement des mesures manquantes&#xA;&#xA;    INSERT INTO dbo.ods_Anomalie (&#xA;        Ref_Intervention,&#xA;        Colonne,&#xA;        ValeurOrigine,&#xA;        Action,&#xA;        Motif&#xA;    )&#xA;    SELECT&#xA;        c.ref_norm,&#xA;        N'Duree_Minutes',&#xA;        c.Duree_Minutes,&#xA;        N'Signalée',&#xA;        N'Durée manquante : NULL conservé'&#xA;&#xA;    FROM #controle c&#xA;    WHERE c.motif=N''&#xA;      AND c.duree_txt=N''&#xA;&#xA;    UNION ALL&#xA;&#xA;    SELECT&#xA;        c.ref_norm,&#xA;        N'Cout_DA',&#xA;        c.Cout_DA,&#xA;        N'Signalée',&#xA;        N'Coût manquant : NULL conservé'&#xA;&#xA;    FROM #controle c&#xA;    WHERE c.motif=N''&#xA;      AND c.cout_txt=N'';&#xA;&#xA;    -- 9. Vérification du bilan du traitement&#xA;&#xA;    IF (SELECT COUNT(*) FROM dbo.stg_Intervention)&#xA;       &lt;&gt;&#xA;       (&#xA;           (SELECT COUNT(*) FROM dbo.ods_Intervention)&#xA;           +&#xA;           (SELECT COUNT(*) FROM dbo.ods_Rejet)&#xA;       )&#xA;    BEGIN&#xA;        THROW 50001,&#xA;              N'Le bilan des lignes CSV ne correspond pas au staging.',&#xA;              1;&#xA;    END;&#xA;&#xA;    COMMIT TRANSACTION;&#xA;&#xA;END TRY&#xA;&#xA;BEGIN CATCH&#xA;&#xA;    IF @@TRANCOUNT&gt;0&#xA;        ROLLBACK TRANSACTION;&#xA;&#xA;    THROW;&#xA;&#xA;END CATCH;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Vider les tables"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Tâche d'exécution de requêtes SQL"
+      DTS:DTSID="{E04815DF-856B-4339-8D75-0FF774CE1E29}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Vider les tables"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{F30A0770-1237-44AE-A4F3-9E6C7AC8A149}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE stg_Intervention; &#xA;TRUNCATE TABLE ods_Intervention; &#xA;TRUNCATE TABLE ods_Rejet; &#xA;TRUNCATE TABLE ods_Anomalie;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte]"
+      DTS:CreationName=""
+      DTS:DTSID="{254258FA-6647-48C0-93DC-0FD91C95BCF6}"
+      DTS:From="Package\Vider les tables"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte"
+      DTS:To="Package\Fichier CSV vers Staging" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{594AACDC-DFBC-4572-AD22-300CE8587BF5}"
+      DTS:From="Package\Fichier CSV vers Staging"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 1"
+      DTS:To="Package\Nettoyage" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Contrainte 2]"
+      DTS:CreationName=""
+      DTS:DTSID="{11A94DEB-1AE1-42ED-B1BB-85AED2CDE662}"
+      DTS:From="Package\Nettoyage"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Contrainte 2"
+      DTS:To="Package\Journal" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--Cette section CDATA contient des informations sur la disposition du package. Elle comprend des informations telles que les coordonnées (x,y), la largeur et la hauteur.-->
+<!--Si vous modifiez manuellement cette section et commettez une erreur, vous pouvez la supprimer. -->
+<!--Le package pourra toujours se charger normalement, mais les informations de disposition précédente seront perdues et le concepteur réorganisera automatiquement les éléments sur l'aire de conception.-->
+<Objects
+  Version="8">
+  <!--Chaque nœud ci-dessous contiendra des propriétés qui n'affectent pas le comportement d'exécution.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="193,43"
+          Id="Package\Fichier CSV vers Staging"
+          TopLeft="158.124992931262,81.8999960947039" />
+        <NodeLayout
+          Size="128,43"
+          Id="Package\Journal"
+          TopLeft="191.749991673977,227.79998939991" />
+        <NodeLayout
+          Size="127,42"
+          Id="Package\Nettoyage"
+          TopLeft="202.499990947545,147.549992964268" />
+        <NodeLayout
+          Size="151,43"
+          Id="Package\Vider les tables"
+          TopLeft="184.374991757796,6.49999969005582" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte]"
+          TopLeft="257.249992344529,49.1666663567225">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,32.7333297379814"
+              Start="0,0"
+              End="0,25.2333297379814">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.2333297379814" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 1]"
+          TopLeft="254.624992931262,124.899996094704">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="11.374998016283,22.6499968695641"
+              Start="0,0"
+              End="11.374998016283,15.1499968695641">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,7.32499843478205" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,7.32499843478205"
+                    Point2="0,11.3249984347821"
+                    Point3="4,11.3249984347821" />
+                  <mssgle:LineSegment
+                    End="7.37499801628303,11.3249984347821" />
+                  <mssgle:CubicBezierSegment
+                    Point1="7.37499801628303,11.3249984347821"
+                    Point2="11.374998016283,11.3249984347821"
+                    Point3="11.374998016283,15.3249984347821" />
+                  <mssgle:LineSegment
+                    End="11.374998016283,15.1499968695641" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Contrainte 2]"
+          TopLeft="265.999990947545,189.549992964268">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-10.249999273568,38.249996435642"
+              Start="0,0"
+              End="-10.249999273568,30.749996435642">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.124998217821" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,15.124998217821"
+                    Point2="0,19.124998217821"
+                    Point3="-4,19.124998217821" />
+                  <mssgle:LineSegment
+                    End="-6.24999927356802,19.124998217821" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-6.24999927356802,19.124998217821"
+                    Point2="-10.249999273568,19.124998217821"
+                    Point3="-10.249999273568,23.124998217821" />
+                  <mssgle:LineSegment
+                    End="-10.249999273568,30.749996435642" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Fichier CSV vers Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="172,43"
+          Id="Package\Fichier CSV vers Staging\Destination OLE DB"
+          TopLeft="336.999989956618,184.999994486571" />
+        <NodeLayout
+          Size="155,43"
+          Id="Package\Fichier CSV vers Staging\Colonne dérivée"
+          TopLeft="345.999989688397,98.9999970495702" />
+        <NodeLayout
+          Size="180,43"
+          Id="Package\Fichier CSV vers Staging\Source du fichier plat"
+          TopLeft="324.999990314245,11.9999996423721" />
+        <EdgeLayout
+          Id="Package\Fichier CSV vers Staging.Paths[Sortie de source de fichier plat]"
+          TopLeft="414.999990314245,54.6666663090388">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="8.33333270748466,44.3333307405314"
+              Start="0,0"
+              End="8.33333270748466,36.8333307405314">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.1666653702657" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,18.1666653702657"
+                    Point2="0,22.1666653702657"
+                    Point3="4,22.1666653702657" />
+                  <mssgle:LineSegment
+                    End="4.33333270748466,22.1666653702657" />
+                  <mssgle:CubicBezierSegment
+                    Point1="4.33333270748466,22.1666653702657"
+                    Point2="8.33333270748466,22.1666653702657"
+                    Point3="8.33333270748466,26.1666653702657" />
+                  <mssgle:LineSegment
+                    End="8.33333270748466,36.8333307405314" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Fichier CSV vers Staging.Paths[Sortie de colonne dérivée]"
+          TopLeft="423.166656489174,141.666663716237">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,43.3333307703337"
+              Start="0,0"
+              End="0,35.8333307703337">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,35.8333307703337" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Fichier CSV vers Staging\Destination OLE DB">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
